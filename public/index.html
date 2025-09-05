@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Code Generator</title>
+</head>
+<body>
+  <h1>Upload CSV to Generate QR Codes</h1>
+  <form action="/upload" method="post" enctype="multipart/form-data">
+    <input type="file" name="csvfile" accept=".csv" required>
+    <button type="submit">Generate QR Codes</button>
+  </form>
+</body>
+</html>
